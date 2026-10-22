@@ -1,0 +1,49 @@
+# macOS / Windows metadata
+.DS_Store
+._*
+Thumbs.db
+Desktop.ini
+
+# Local editor and agent state
+.idea/
+.vscode/
+.obsidian/workspace*.json
+.codex/
+.claude/
+*.swp
+*.swo
+~$*
+
+# Python / Jupyter environments and caches
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+.coverage
+htmlcov/
+
+# Dependencies and disposable local outputs
+node_modules/
+/tmp/
+/temp/
+*.tmp
+*.log
+
+# Secrets and machine-specific configuration
+.env
+.env.*
+!.env.example
+!.env.sample
+.aws/
+.ssh/
+*.pem
+*.key
+
+# Course PDFs, slides, notebooks, datasets and note images are intentional
+# repository content. Do not ignore them by extension.

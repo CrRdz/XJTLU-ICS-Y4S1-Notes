@@ -1,0 +1,13 @@
+column,type,description,values
+reservation_id,identifier,Unique reservation ID. Not a feature; use it only to match predictions to rows.,PT + 6 digits
+booking_channel,categorical,How the reservation was made.,"Online_Platform, Travel_Agent, Corporate, Airline_Partner, Promotional"
+days_booked_in_advance,integer,Days between making the reservation and the scheduled pickup date.,0 or more
+weekday_nights,integer,Rental nights falling on Monday to Friday.,0 or more
+weekend_nights,integer,Rental nights falling on Saturday or Sunday.,0 or more
+vehicle_class,categorical,Campervan class reserved.,"Micro, Compact, PopTop, Standard, Luxury, Family, Motorhome"
+n_adults,integer,Adult travellers on the reservation.,0 or more
+n_children,integer,Child travellers on the reservation.,0 or more
+camping_kit,categorical,Optional camping equipment package.,"No_Kit, Basic, Comfort, Deluxe"
+nightly_rate_cny,float,Average price per night in CNY (0 = free promotional rental).,0 or more
+n_addon_requests,integer,"Add-on requests such as a bike rack, child seat or extra bedding.",0 or more
+cancelled,binary (target),Whether the reservation was cancelled before pickup.,"1 = cancelled, 0 = picked up"

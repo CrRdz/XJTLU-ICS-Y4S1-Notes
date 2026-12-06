@@ -1,0 +1,53 @@
+ADS305 Big Data Analytics, Week 9
+Lab 7 (PCA) and Lab 8 (Clustering)
+
+HOW TO USE THIS FOLDER
+
+Download the whole folder, not the single files.
+
+Use the Download folder button on the Learning Mall page. The Lab 7 notebook reads its
+data and its images from folders beside it, so it only runs if those folders come with
+it and stay where they are. If you download one file on its own, the images show as
+broken and the notebook fails at the first cell that loads data, and nothing is wrong
+with your Python.
+
+
+WHAT IS IN HERE
+
+  ADS305_Week9_Lab7_PCA.pptx          The briefing slides for Lab 7.
+  ADS305_Week9_Lab8_Clustering.pptx   The briefing slides for Lab 8.
+
+  Lab 7 PCA/
+      data/        mnist.zip and mtcars.csv. The notebook unzips mnist.zip itself.
+      fig/         Eight images. The notebook shows six of them in its text cells.
+      notebook/    lab_07_students.ipynb. This is the one you open.
+
+  Lab 8 Clustering/
+      Lab10 Clustering.ipynb. One notebook, and it needs no data folder. It is lab 8
+      on this module and keeps the name it arrived with.
+
+
+THE ONE THING THAT BREAKS IT
+
+Keep data, fig and notebook side by side inside Lab 7 PCA.
+
+The notebook refers to ../data/ and ../fig/, which means "go up one level from the
+notebook folder, then into data, or into fig". Move the notebook somewhere else, or
+flatten the three folders into one, and those paths stop resolving.
+
+Open it from inside the notebook folder, not from the level above, so that the working
+directory is the one the paths were written against.
+
+If the Lab 7 notebook stops at cell 52, the fix is on slide 11 of the Lab 7 briefing.
+
+
+THE ORDER TO WORK IN
+
+Read the briefing slides for the lab you are in, then open that lab's notebook and work
+down it. Lab 7 first, then Lab 8.
+
+
+IF SOMETHING IS MISSING OR WILL NOT OPEN
+
+Bring it to your lab session, with the name of the file and what you tried. Office hours
+are Wednesdays 14:00 to 18:00, SD348.
